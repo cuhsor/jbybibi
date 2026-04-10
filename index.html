@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>初三科学专题：功与能全能通关手册</title>
+    <!-- 引入 Tailwind CSS 进行美化 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- MathJax 配置：确保能识别 $...$ 格式 -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+    <!-- 引入 MathJax 引擎 -->
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;700&display=swap');
+        body { font-family: 'Noto Sans SC', sans-serif; scroll-behavior: smooth; }
+        .formula-card { @apply bg-blue-50 p-4 rounded-xl border-l-4 border-blue-500 my-4 shadow-sm; }
+        .logic-card { @apply bg-white p-6 rounded-2xl shadow-sm border border-gray-100 transition-all hover:shadow-md; }
+        .highlight-red { @apply text-red-600 font-bold; }
+        .model-tag { @apply inline-block px-2 py-1 rounded text-xs font-bold mr-2 mb-2; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 leading-relaxed">
+
+    <!-- 导航栏 -->
+    <nav class="bg-slate-900 text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl font-bold tracking-tighter text-blue-400">PHYSICS</span>
+                <span class="text-lg font-light border-l pl-2 border-slate-700">功与能专题</span>
+            </div>
+            <div class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#section1" class="hover:text-blue-400">功与功率</a>
+                <a href="#section2" class="hover:text-blue-400">动能势能</a>
+                <a href="#section3" class="hover:text-blue-400">转化守恒</a>
+                <a href="#section4" class="hover:text-blue-400">核心模型</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-white pt-16 pb-12 border-b">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-5xl font-black text-slate-900 mb-6">中考科学真题考点深度解析</h1>
+            <p class="text-xl text-slate-500 max-w-3xl mx-auto">
+                本手册基于 <span class="font-bold text-slate-800">2020-2024 浙江中考真题</span> 编写，已修正所有公式显示问题，并针对复杂物理过程进行建模分析。
+            </p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12 space-y-12">
+        
+        <!-- 第一部分：功与功率 -->
+        <section id="section1" class="logic-card">
+            <div class="flex items-center mb-6">
+                <span class="text-3xl mr-4">🎯</span>
+                <h2 class="text-2xl font-bold text-slate-800">第一部分：机械功与功率</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="font-bold text-blue-600 border-b pb-2 mb-4">1. 功的定义与要素</h3>
+                    <p class="text-slate-600 text-sm mb-2">做功公式：</p>
+                    <div class="formula-card">
+                        <p class="text-center text-xl">$$W = F \cdot s$$</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded-lg text-sm space-y-2 mt-4">
+                        <p class="font-bold text-slate-700 underline">不做功的三种情形（必考）：</p>
+                        <ul class="list-disc list-inside text-slate-600 space-y-1">
+                          <li><span class="font-bold">有力无距：</span>如搬而未动、提桶原地站立。</li>
+                          <li><span class="font-bold">有距无力：</span>如物体靠惯性在光滑平面滑行。</li>
+                          <li><span class="font-bold">垂直无距：</span>如提桶水平行走（重力与位移垂直）。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-bold text-blue-600 border-b pb-2 mb-4">2. 功率的概念</h3>
+                    <p class="text-slate-600 text-sm mb-2">功率公式：</p>
+                    <div class="formula-card">
+                        <p class="text-center text-xl">$$P = \frac{W}{t} = F \cdot v$$</p>
+                    </div>
+                    <div class="bg-amber-50 p-4 rounded-lg border-l-4 border-amber-500 text-sm mt-4">
+                        <p class="font-bold text-amber-800">🔥 中考考点提示：</p>
+                        <p class="text-amber-700 mt-1">比较重力做功快慢时，需看重力与垂直方向速度的乘积：$$P_G = G \cdot v_{\text{垂直}}$$。在相同时间内下降的高度越多，功率越大。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第二部分：动能与势能 -->
+        <section id="section2" class="logic-card">
+            <div class="flex items-center mb-6">
+                <span class="text-3xl mr-4">🔋</span>
+                <h2 class="text-2xl font-bold text-slate-800">第二部分：动能、势能及其影响因素</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-6 bg-emerald-50 rounded-xl border border-emerald-100">
+                    <h4 class="font-bold text-emerald-800 mb-2">动能 (Kinetic)</h4>
+                    <p class="text-xs text-emerald-600 mb-4">物体由于<span class="font-bold">运动</span>而具有的能</p>
+                    <ul class="text-sm space-y-2 text-emerald-900">
+                        <li>• 质量 $m$：正比关系</li>
+                        <li>• 速度 $v$：平方倍关系</li>
+                        <li class="p-2 bg-white rounded-lg border border-emerald-200 mt-2 text-xs">
+                            $$E_k = \frac{1}{2}mv^2$$
+                            速度翻倍，动能变 4 倍！
+                        </li>
+                    </ul>
+                </div>
+                <div class="p-6 bg-orange-50 rounded-xl border border-orange-100">
+                    <h4 class="font-bold text-orange-800 mb-2">重力势能 (Potential)</h4>
+                    <p class="text-xs text-orange-600 mb-4">物体由于<span class="font-bold">被举高</span>而具有的能</p>
+                    <ul class="text-sm space-y-2 text-orange-900">
+                        <li>• 质量 $m$</li>
+                        <li>• 高度 $h$</li>
+                        <li class="p-2 bg-white rounded-lg border border-orange-200 mt-2 text-xs">
+                            $$E_p = mgh$$
+                            高度是相对于参考面的。
+                        </li>
+                    </ul>
+                </div>
+                <div class="p-6 bg-indigo-50 rounded-xl border border-indigo-100">
+                    <h4 class="font-bold text-indigo-800 mb-2">弹性势能 (Elastic)</h4>
+                    <p class="text-xs text-indigo-600 mb-4">物体由于<span class="font-bold">弹性形变</span>而具有的能</p>
+                    <ul class="text-sm space-y-2 text-indigo-900">
+                        <li>• 形变量：形变越大，能越大</li>
+                        <li>• 弹性形变在复原时做功</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第三部分：机械能转化 -->
+        <section id="section3" class="bg-slate-900 text-white p-10 rounded-3xl shadow-2xl">
+            <h2 class="text-2xl font-bold mb-8 flex items-center">
+                <span class="mr-4">⚖️</span> 机械能转化与守恒的判定逻辑
+            </h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-4">
+                    <div class="model-tag bg-blue-500">守恒场景</div>
+                    <p class="text-slate-300 text-sm italic">“若不计空气阻力、摩擦力...”</p>
+                    <div class="p-5 bg-slate-800 rounded-2xl border border-slate-700">
+                        <p class="text-sm mb-4">机械能总量保持不变：</p>
+                        <p class="text-yellow-400 font-mono text-lg text-center">$$E_{\text{总}} = E_k + E_p = \text{常数}$$</p>
+                    </div>
+                    <p class="text-xs text-slate-500">例如：单摆往复、小球自由落体（不计阻力）。</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="model-tag bg-red-500">非守恒场景</div>
+                    <p class="text-slate-300 text-sm italic">“若存在摩擦、高度逐次降低...”</p>
+                    <div class="p-5 bg-slate-800 rounded-2xl border border-slate-700">
+                        <p class="text-sm mb-4">机械能转化为内能：</p>
+                        <p class="text-red-400 font-mono text-lg text-center">$$E_{\text{机械}} \rightarrow Q_{\text{内能}}$$</p>
+                    </div>
+                    <p class="text-xs text-slate-500">例如：乒乓球回弹高度减小、雨滴匀速降落。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第四部分：四大高频真题模型 -->
+        <section id="section4" class="space-y-8">
+            <div class="flex items-center mb-2">
+                <span class="text-3xl mr-4">🎢</span>
+                <h2 class="text-2xl font-bold text-slate-800">第四部分：中考真题四大高频模型深度解析</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-amber-100 border-l-8 border-l-amber-400">
+                    <h4 class="font-bold text-amber-900 text-lg mb-3">① 滚摆与乒乓球模型</h4>
+                    <p class="text-sm text-slate-700 mb-4">
+                        针对 PDF 中的“щищ”干扰字符，我们应关注<span class="font-bold">回弹高度</span>。
+                    </p>
+                    <div class="bg-amber-50 p-4 rounded-lg text-xs leading-relaxed">
+                        每次下落并上升，滚摆高度都会略微降低，说明存在空气阻力和摩擦。机械能<span class="highlight-red">不守恒</span>。在同一水平高度，上升过程中的动能必然小于下降过程中的动能。
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-blue-100 border-l-8 border-l-blue-400">
+                    <h4 class="font-bold text-blue-900 text-lg mb-3">② 蹦极模型（极易错点）</h4>
+                    <p class="text-sm text-slate-700 mb-4">
+                        关注下落过程中的三个关键阶段。
+                    </p>
+                    <div class="bg-blue-50 p-4 rounded-lg text-xs leading-relaxed space-y-2">
+                        <p>1. <span class="font-bold">绳刚拉直前：</span>自由落体，动能增大。</p>
+                        <p>2. <span class="font-bold">拉直后至受力平衡前：</span>重力 > 弹力，继续加速，动能继续增大。</p>
+                        <p>3. <span class="font-bold">受力平衡点（重力 = 弹力）：</span><span class="highlight-red">动能最大点！</span></p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-rose-100 border-l-8 border-l-rose-400">
+                    <h4 class="font-bold text-rose-900 text-lg mb-3">③ 火箭升空与组合体运行</h4>
+                    <p class="text-sm text-slate-700 mb-4">
+                        对应 PDF 第 1 页及天舟六号题目。
+                    </p>
+                    <div class="bg-rose-50 p-4 rounded-lg text-xs leading-relaxed">
+                        <span class="font-bold">加速升空：</span>$v \uparrow$ (动能增) + $h \uparrow$ (势能增) $\rightarrow$ 机械能<span class="highlight-red">剧烈增大</span>。
+                        <br><span class="font-bold">组合体运行：</span>在椭圆轨道运行时，动能与势能相互转化，机械能守恒。
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-emerald-100 border-l-8 border-l-emerald-400">
+                    <h4 class="font-bold text-emerald-900 text-lg mb-3">④ 匀速下落模型（雨滴）</h4>
+                    <p class="text-sm text-slate-700 mb-4">
+                        对应 PDF 第 5 页第 20 题。
+                    </p>
+                    <div class="bg-emerald-50 p-4 rounded-lg text-xs leading-relaxed">
+                        当雨滴受到的空气阻力等于重力时，开始<span class="font-bold">匀速下落</span>。
+                        此时：动能不变，高度下降导致势能减小。
+                        <br><span class="font-bold">能量走向：</span>减小的势能全部转化为克服阻力的内能（发热）。
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-500 py-12 text-center text-xs">
+        <p class="mb-2">初三科学 · 专题 05 能的转化与机械能守恒</p>
+        <p>© 2024 中考真题分类汇编 · 修正公式渲染版</p>
+    </footer>
+
+</body>
+</html>
